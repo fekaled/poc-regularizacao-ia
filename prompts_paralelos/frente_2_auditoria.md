@@ -21,3 +21,7 @@ Você vai implementar a página `pages/2_Auditoria_e_EAP.py` (e scripts auxiliar
    - Banner semáforo com `status_parecer` (`BLOQUEADO` / `PENDENTE` / `APROVADO`), `nivel_risco` e métricas de área (Matrícula vs. Campo vs. Divergência %).
    - Tabela de inconsistências colorida por gravidade com evidência e regra violada.
    - Checklist de documentos faltantes e visualização da Mini-EAP (tabela + gráfico de sequência/timeline ou diagrama de dependências por perfil: `OAB`, `CREA/CAU`, `CAMPO`, `PMO`).
+
+---
+
+> **Regra de branch (`feat/demo-02-auditoria`):** Não altere `schemas.py`, `app.py`, `.gitignore`, `.env.example`, `requirements.txt`, `data/mock_*.json` nem páginas/pastas de outras frentes. Trabalhe apenas em `pages/2_Auditoria_e_EAP.py`, na sua pasta `src_demo2/` e no seu arquivo de testes isolado `tests/test_demo2.py` (não crie nem edite arquivos compartilhados como `tests/__init__.py` ou `tests/conftest.py`). Caso precise de alguma biblioteca fora de `requirements.txt`, apenas liste no resumo final.

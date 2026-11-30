@@ -22,3 +22,7 @@ Você vai implementar a página `pages/1_Ingestao_Extracao.py` (e scripts auxili
    - Seletor de modo (`LLM_REAL` / `MOCK_OFFLINE`), botão "Gerar e Carregar Caso IMOVEL-PB-0042" e suporte a upload manual de PDFs.
    - Cards visuais de alerta (vermelho para certidão vencida, hipoteca ativa e quebra de SLA < 5 dias úteis).
    - Visualização lado a lado: texto/metadados dos PDFs + tabela de documentos triados + JSON estruturado com citações expansíveis por página.
+
+---
+
+> **Regra de branch (`feat/demo-01-ingestao`):** Não altere `schemas.py`, `app.py`, `.gitignore`, `.env.example`, `requirements.txt`, `data/mock_*.json` nem páginas/pastas de outras frentes. Trabalhe apenas em `pages/1_Ingestao_Extracao.py`, na sua pasta `src_demo1/` e no seu arquivo de testes isolado `tests/test_demo1.py` (não crie nem edite arquivos compartilhados como `tests/__init__.py` ou `tests/conftest.py`). Caso precise de alguma biblioteca fora de `requirements.txt`, apenas liste no resumo final.

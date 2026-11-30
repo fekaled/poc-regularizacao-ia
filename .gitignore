@@ -20,3 +20,10 @@ __pycache__/
 # OS / Editor files
 .DS_Store
 Thumbs.db
+
+# Runtime pipeline artifacts (keep data/mock_*.json tracked)
+data/01_extracao.json
+data/02_auditoria_plano.json
+data/03_minuta_auditada.json
+data/*.docx
+data/pdfs_sinteticos/

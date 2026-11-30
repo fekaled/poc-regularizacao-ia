@@ -20,3 +20,7 @@ Você vai implementar a página `pages/3_Geracao_Validada.py` (e scripts auxilia
    - Botão de geração + toggle **"Simular Alucinação (Teste de Bloqueio do Auditor)"**.
    - Selo de Auditoria de Grounding (verde `100% lastreado` ou vermelho `BLOQUEADO POR ALUCINAÇÃO DETECTADA` destacando exatamente os trechos sem lastro).
    - Prévia da minuta formatada, painel interativo de revisão *Human-in-the-Loop* (`OAB`, `CREA/CAU`, `PMP`) e botão de download do `.docx` (bloqueado ou com aviso caso o Auditor detecte alucinação).
+
+---
+
+> **Regra de branch (`feat/demo-03-geracao`):** Não altere `schemas.py`, `app.py`, `.gitignore`, `.env.example`, `requirements.txt`, `data/mock_*.json` nem páginas/pastas de outras frentes. Trabalhe apenas em `pages/3_Geracao_Validada.py`, na sua pasta `src_demo3/` e no seu arquivo de testes isolado `tests/test_demo3.py` (não crie nem edite arquivos compartilhados como `tests/__init__.py` ou `tests/conftest.py`). Caso precise de alguma biblioteca fora de `requirements.txt`, apenas liste no resumo final.
