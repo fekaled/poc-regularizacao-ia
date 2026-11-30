@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "gerado_em": "2026-11-29T17:05:00",
+  "modo_execucao": "MOCK_OFFLINE",
+  "imovel_id": "IMOVEL-PB-0042",
+  "status_parecer": "BLOQUEADO",
+  "nivel_risco": "ALTO",
+  "area_matricula_m2": 12500.0,
+  "area_poligonal_campo_m2": 13280.0,
+  "divergencia_area_m2": 780.0,
+  "divergencia_area_pct": 6.24,
+  "tolerancia_area_pct": 5.0,
+  "exige_retificacao_area": true,
+  "resumo_executivo_auditoria": "Protocolo bloqueado devido a 4 pendências críticas: divergência cartográfica de +6,24% (acima da tolerância de 5%), titularidade em nome de terceiro sem averbação da promessa, hipoteca ativa na Av. 04 sem baixa, certidão fiscal/IPTU vencida com débito em aberto e guia de emolumentos com SLA de pagamento crítico (3 dias úteis).",
+  "inconsistencias": [
+    {
+      "id": "INC-01",
+      "eixo": "CARTOGRAFICO",
+      "gravidade": "ALTA",
+      "titulo": "Divergência de área acima da tolerância (+6,24%)",
+      "descricao": "Área levantada em campo (13.280,00 m²) excede em 780,00 m² (+6,24%) a área registrada na Matrícula 18.450 (12.500,00 m²).",
+      "evidencia": "Cálculo determinístico: (13280.0 - 12500.0) / 12500.0 = +6,24% (> 5,0%). Fonte: Matrícula pág. 1 vs. Poligonal de Campo.",
+      "regra_violada": "Tolerância de divergência de área (5%) — exige procedimento de Retificação de Área."
+    },
+    {
+      "id": "INC-02",
+      "eixo": "DOMINIAL",
+      "gravidade": "ALTA",
+      "titulo": "Titularidade em nome de terceiro e hipoteca ativa (Av. 04)",
+      "descricao": "Imóvel permanece registrado em nome da Indústria Metalúrgica Guanabara Ltda. com hipoteca ativa em favor do Banco Regional de Fomento S.A.",
+      "evidencia": "01_Matricula_18450_IMOVEL-PB-0042.pdf (págs. 1 e 2, Av. 04).",
+      "regra_violada": "Conformidade dominial e inexistência de gravames impeditivos para transferência/registro."
+    },
+    {
+      "id": "INC-03",
+      "eixo": "FISCAL",
+      "gravidade": "ALTA",
+      "titulo": "Certidão fiscal/IPTU vencida e com débito em aberto",
+      "descricao": "Certidão emitida em 03/05/2026 expirou após 180 dias e aponta débito tributário municipal pendente.",
+      "evidencia": "02_Certidao_IPTU_IMOVEL-PB-0042.pdf (pág. 1).",
+      "regra_violada": "Regularidade fiscal obrigatória para lavratura de escritura e registro."
+    },
+    {
+      "id": "INC-04",
+      "eixo": "FINANCEIRO_SLA",
+      "gravidade": "MEDIA",
+      "titulo": "Quebra de SLA no prazo de envio da guia GRERJ",
+      "descricao": "Guia de R$ 1.850,00 vence em 3 dias úteis, descumprindo a antecedência mínima de 5 dias úteis.",
+      "evidencia": "03_Guia_GRERJ_IMOVEL-PB-0042.pdf (pág. 1) — Vencimento 03/12/2026.",
+      "regra_violada": "Prazo mínimo de 5 dias úteis para envio de guias/boletos à contratante."
+    }
+  ],
+  "checklist_faltante": [
+    {
+      "eixo": "DOMINIAL",
+      "documento_ou_acao": "Termo de Quitação / Autorização de Baixa da Hipoteca (Av. 04)",
+      "motivo": "Necessário para cancelar gravame ativo antes da transferência definitiva.",
+      "obrigatorio_para_protocolo": true
+    },
+    {
+      "eixo": "CARTOGRAFICO",
+      "documento_ou_acao": "Planta, Memorial Descritivo retificado (N-1041 / NBR-17047), ART/RRT e anuência dos confrontantes",
+      "motivo": "Obrigatório para retificação administrativa de área (+6,24%).",
+      "obrigatorio_para_protocolo": true
+    },
+    {
+      "eixo": "FISCAL",
+      "documento_ou_acao": "Certidão Negativa de Débitos Municipais (CND/IPTU) atualizada",
+      "motivo": "Substituir certidão vencida há 210 dias e comprovar quitação do débito.",
+      "obrigatorio_para_protocolo": true
+    },
+    {
+      "eixo": "OPERACIONAL",
+      "documento_ou_acao": "Reemissão de guia GRERJ com novo vencimento (>= 5 dias úteis)",
+      "motivo": "Atender SLA financeiro contratual e evitar perda de prazo ou glosa.",
+      "obrigatorio_para_protocolo": true
+    }
+  ],
+  "eap_acoes": [
+    {
+      "ordem": 1,
+      "codigo_wbs": "1.1",
+      "tarefa": "Solicitar reemissão da guia GRERJ com vencimento >= 5 dias úteis e atualizar controle de reembolso",
+      "responsavel": "PMO",
+      "dependencias": [],
+      "prazo_estimado_dias": 2,
+      "entregavel": "Guia GRERJ reemitida dentro do SLA"
+    },
+    {
+      "ordem": 2,
+      "codigo_wbs": "1.2",
+      "tarefa": "Levantar saldo devedor de IPTU junto à Prefeitura de Duque de Caxias e emitir CND atualizada",
+      "responsavel": "CAMPO",
+      "dependencias": [],
+      "prazo_estimado_dias": 10,
+      "entregavel": "CND Municipal válida (180 dias)"
+    },
+    {
+      "ordem": 3,
+      "codigo_wbs": "2.1",
+      "tarefa": "Obter termo de quitação junto ao Banco Regional de Fomento S.A. e requerer baixa da hipoteca (Av. 04)",
+      "responsavel": "OAB",
+      "dependencias": [],
+      "prazo_estimado_dias": 25,
+      "entregavel": "Matrícula atualizada com cancelamento da Av. 04"
+    },
+    {
+      "ordem": 4,
+      "codigo_wbs": "2.2",
+      "tarefa": "Elaborar Planta e Memorial Descritivo de retificação (13.280,00 m²) com ART/RRT e colher anuência de confrontantes",
+      "responsavel": "CREA/CAU",
+      "dependencias": [],
+      "prazo_estimado_dias": 20,
+      "entregavel": "Dossiê técnico de retificação assinado com ART/RRT"
+    },
+    {
+      "ordem": 5,
+      "codigo_wbs": "3.1",
+      "tarefa": "Protocolar retificação de área e averbação/escritura de transferência definitiva no 2º RGI de Duque de Caxias",
+      "responsavel": "OAB",
+      "dependencias": [
+        "1.2",
+        "2.1",
+        "2.2"
+      ],
+      "prazo_estimado_dias": 30,
+      "entregavel": "Matrícula 18.450 retificada e registrada em nome da contratante"
+    }
+  ]
+}

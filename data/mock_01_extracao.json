@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "gerado_em": "2026-11-29T17:00:00",
+  "modo_execucao": "MOCK_OFFLINE",
+  "imovel_id": "IMOVEL-PB-0042",
+  "nome_ativo": "Terreno Urbano/Industrial - Estação de Válvulas / Apoio Operacional",
+  "municipio_uf": "Duque de Caxias - RJ",
+  "documentos": [
+    {
+      "arquivo": "01_Matricula_18450_IMOVEL-PB-0042.pdf",
+      "tipo_documento": "MATRICULA",
+      "pertence_ao_imovel": true,
+      "legivel": true,
+      "data_emissao": "2026-11-15",
+      "data_validade": "2026-12-15",
+      "validade_ok": true,
+      "alertas": [
+        "Titularidade em nome de terceiro (Indústria Metalúrgica Guanabara Ltda.).",
+        "Ônus real ativo identificado na Av. 04 (Hipoteca sem baixa)."
+      ],
+      "citacoes": [
+        {
+          "arquivo": "01_Matricula_18450_IMOVEL-PB-0042.pdf",
+          "pagina": 1,
+          "trecho_literal": "IMÓVEL: Terreno urbano com área total de 12.500,00 m², situado no Município de Duque de Caxias/RJ."
+        },
+        {
+          "arquivo": "01_Matricula_18450_IMOVEL-PB-0042.pdf",
+          "pagina": 2,
+          "trecho_literal": "Av. 04 - HIPOTECA: Constituída hipoteca em favor do Banco Regional de Fomento S.A., sem averbação de cancelamento."
+        }
+      ]
+    },
+    {
+      "arquivo": "02_Certidao_IPTU_IMOVEL-PB-0042.pdf",
+      "tipo_documento": "CERTIDAO_FISCAL_IPTU",
+      "pertence_ao_imovel": true,
+      "legivel": true,
+      "data_emissao": "2026-05-03",
+      "data_validade": "2026-10-30",
+      "validade_ok": false,
+      "alertas": [
+        "Certidão fiscal vencida (emitida há 210 dias; validade máxima de 180 dias).",
+        "Consta débito de IPTU em aberto referente ao exercício anterior."
+      ],
+      "citacoes": [
+        {
+          "arquivo": "02_Certidao_IPTU_IMOVEL-PB-0042.pdf",
+          "pagina": 1,
+          "trecho_literal": "Data de Emissão: 03/05/2026 - Validade: 180 dias. Situação: CONSTA DÉBITO DE IPTU EM ABERTO."
+        }
+      ]
+    },
+    {
+      "arquivo": "03_Guia_GRERJ_IMOVEL-PB-0042.pdf",
+      "tipo_documento": "GUIA_PAGAMENTO",
+      "pertence_ao_imovel": true,
+      "legivel": true,
+      "data_emissao": "2026-11-26",
+      "data_validade": "2026-12-03",
+      "validade_ok": true,
+      "alertas": [
+        "QUEBRA DE SLA: Vencimento em 3 dias úteis (abaixo da antecedência mínima contratual de 5 dias úteis)."
+      ],
+      "citacoes": [
+        {
+          "arquivo": "03_Guia_GRERJ_IMOVEL-PB-0042.pdf",
+          "pagina": 1,
+          "trecho_literal": "GRERJ - Emolumentos Cartorários - Valor Total: R$ 1.850,00 - Vencimento: 03/12/2026."
+        }
+      ]
+    }
+  ],
+  "matricula": {
+    "numero": "18.450",
+    "cartorio": "2º Ofício de Registro de Imóveis de Duque de Caxias - RJ",
+    "municipio_uf": "Duque de Caxias - RJ",
+    "area_m2": 12500.0,
+    "proprietario_registrado": "Indústria Metalúrgica Guanabara Ltda.",
+    "titularidade_petrobras": false,
+    "observacao_posse": "Imóvel ocupado com base em Instrumento Particular de Promessa de Compra e Venda não averbado na matrícula.",
+    "onus_ativos": [
+      {
+        "averbacao": "Av. 04",
+        "tipo": "Hipoteca",
+        "credor_ou_beneficiario": "Banco Regional de Fomento S.A.",
+        "descricao": "Hipoteca antiga registrada sobre o terreno sem averbação posterior de baixa ou quitação.",
+        "ativo": true,
+        "citacao": {
+          "arquivo": "01_Matricula_18450_IMOVEL-PB-0042.pdf",
+          "pagina": 2,
+          "trecho_literal": "Av. 04 - HIPOTECA: Constituída hipoteca em favor do Banco Regional de Fomento S.A., sem averbação de cancelamento."
+        }
+      }
+    ],
+    "citacao_pagina": {
+      "arquivo": "01_Matricula_18450_IMOVEL-PB-0042.pdf",
+      "pagina": 1,
+      "trecho_literal": "Matrícula nº 18.450 - Proprietária: Indústria Metalúrgica Guanabara Ltda. - Área: 12.500,00 m²."
+    }
+  },
+  "guia_pagamento": {
+    "tipo_guia": "GRERJ - Emolumentos Cartorários",
+    "codigo_barras": "85810000018500000240202612031845000000000042",
+    "valor_brl": 1850.0,
+    "data_vencimento": "2026-12-03",
+    "dias_uteis_ate_vencimento": 3,
+    "sla_minimo_dias_uteis": 5,
+    "sla_alerta": true,
+    "mensagem_sla": "ATENÇÃO: Guia vence em 3 dias úteis. Regra contratual exige envio mínimo com 5 dias úteis de antecedência.",
+    "citacao": {
+      "arquivo": "03_Guia_GRERJ_IMOVEL-PB-0042.pdf",
+      "pagina": 1,
+      "trecho_literal": "GRERJ - Emolumentos Cartorários - Valor Total: R$ 1.850,00 - Vencimento: 03/12/2026."
+    }
+  }
+}
